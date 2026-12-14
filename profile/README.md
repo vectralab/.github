@@ -32,8 +32,6 @@ VectraLab designs, builds, and maintains robust web applications, distributed ba
 
 ---
 
-### Contact & Network
+### Contact
 
-- **Maintainer**: [@leuthra](https://github.com/leuthra)
-- **Website**: [romi.my.id](https://romi.my.id)
-- **Inquiries**: Reach out via GitHub issues or email listed on maintainer profile.
+- Reach out via GitHub issues.
